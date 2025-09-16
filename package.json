@@ -1,8 +1,9 @@
 {
   "name": "catch-up",
   "version": "1.0.0",
-  "description": "New application for catching up with the latest news.",
-  "author": "Ariana Ramirez",
+  "description": "News application for catching up with the latest news.",
+  "author": "Open-Source Applications Development Team",
+  "license": "MIT",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -30,6 +31,8 @@
     "@angular/forms": "^20.3.0",
     "@angular/platform-browser": "^20.3.0",
     "@angular/router": "^20.3.0",
+    "@ngx-translate/core": "^17.0.0",
+    "@ngx-translate/http-loader": "^17.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
